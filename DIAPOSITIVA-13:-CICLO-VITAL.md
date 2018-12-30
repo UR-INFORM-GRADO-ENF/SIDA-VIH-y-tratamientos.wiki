@@ -1,5 +1,3 @@
-### CICLO VITAL
-
 ![CICO VITAL](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/blob/master/Diapositiva%203.jpg)
 
 
