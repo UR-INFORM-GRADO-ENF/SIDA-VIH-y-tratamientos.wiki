@@ -1,7 +1,5 @@
 [ARTÍCULOS](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/wiki/ART%C3%8DCULOS)
 
-DIAPOSITIVAS:
-
 [DIAPOSITIVA 1](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/wiki/DIAPOSITIVA-1)
 
 [DIAPOSITIVA 2](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/wiki/DIAPOSITIVA-2)
