@@ -1,15 +1,15 @@
-### **ARTICULO 1**: _Cáncer en pacientes viviendo con VIH/sida_
+### **ARTÍCULO 1**: _Cáncer en pacientes viviendo con VIH/sida_
 
 **RESUMEN:** Introducción: Las personas con infección por el VIH tienen un riesgo mayor de padecer ciertos tipos de cáncer que las personas del mismo grupo de edad que no tienen dicha infección. Tres de estos cánceres son: el sarcoma de Kaposi, el linfoma Hodgkin y el cáncer de cérvix. Objetivo: Profundizar los aspectos esenciales de los cánceres más frecuentes en pacientes viviendo con VIH/sida.  Métodos: Revisión bibliográfica sobre los tipos de cáncer en pacientes seropositivos. Para ello se consultaron varios sitios web certificados, revistas electrónicas y libros, haciendo uso de buscadores. Los resultados se presentaron mediante programas de paquete Office 2007 tales como Microsoft Word.  Conclusiones: Es importante conocer los tipos de cáncer más frecuentes en pacientes viviendo con VIH/sida. Se profundizó en los cánceres más frecuentes tales como el sarcoma de Kaposi, linfomas de Hodgkin, el cáncer de cérvix entre otros.
 
 Link: [Artículo 1](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/blob/master/VIH%20y%20Cancer.pdf)
 
-### **ARTICULO 2**: _VIH y menopausia_
+### **ARTÍCULO 2**: _VIH y menopausia_
 **RESUMEN**: Tras la introducción del tratamiento antirretroviral de alta eficacia (TAR) en 1996 hemos asistido a un significativo descenso en la morbimortalidad de las personas que viven con la infección por el virus de la inmunodeficiencia humana (VIH), de manera que el número de personas con VIH que alcanzan edades avanzadas es cada vez mayor y, en el caso de las mujeres, se ha incrementado de manera importante el número de mujeres con VIH que llegan a la menopausia. Los cambios fisiológicos y psicológicos que se producen en esta etapa de la vida de la mujer impactan a corto y largo plazo en la calidad de vida y morbimortalidad de la mujer. Conocer estos cambios y la interacción entre el VIH y la menopausia es fundamental para el correcto cuidado de la mujer con VIH. 
 
 Link: [Artículo 2](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/blob/master/VIH%20y%20Menopausia.pdf)
 
-### **ARTICULO 3**: _Ansiedad, depresión y percepción de control en mujeres diagnosticadas con VIH/Sida_
+### **ARTÍCULO 3**: _Ansiedad, depresión y percepción de control en mujeres diagnosticadas con VIH/Sida_
 
 **RESUMEN**: En la actualidad mundial se observa un aumento significativo de casos de infección por VIH en mujeres. Las nuevas medicaciones antirretrovirales han logrado avances en cuanto a la cantidad de vida mas no a su calidad ya que variables psicológicas afectan la evolución de la infección. Esta investigación describe la ansiedad, depresión y percepción de control como variables psicológicas que intervienen en el proceso de infección. Dentro de los hallazgos más importantes se encuentra que un considerable número de participantes (23,4%) presentó altos niveles de ansiedad. Algunos (10,63%) presentaron altos niveles de depresión y en un menor número (6,38%) se encontró bajos niveles de Percepción de Control. Los resultados de esta última variable están relacionados con conclusiones de otras investigaciones donde se plantea su importancia en factores como: generación de conductas de autocuidado, sensación de autoeficacia, entre otros. Finalmente, se confirmó que la percepción de control es un predictor de salud mental y física. Esta investigación fue de carácter no experimental, de tipo descriptivo-correlacional con diseño transversal y en ella participaron 48 mujeres diagnosticadas con VIH/Sida de la ciudad de Cali, Colombia.
 
