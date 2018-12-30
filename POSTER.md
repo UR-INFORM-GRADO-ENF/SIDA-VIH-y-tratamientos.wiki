@@ -1,0 +1,1 @@
+![Poster VIH y SIDA](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/blob/master/POSTER%20VIH%20Y%20SIDA.jpg)
