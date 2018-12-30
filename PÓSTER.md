@@ -1,0 +1,3 @@
+![Póster VIH y SIDA](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/blob/master/POSTER%20VIH%20Y%20SIDA.jpg)
+
+En este póster hablaremos sobre la relación que tiene el SIDA con la menopausia, cáncer y salud mental.
