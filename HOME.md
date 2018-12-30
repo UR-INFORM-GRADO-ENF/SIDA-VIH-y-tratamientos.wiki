@@ -1,7 +1,7 @@
 Hola somos Ines, Yessica y Goiuri y nuestra presentación trata sobre el SIDA-VIH.
 
 
-INDICE
+ÍNDICE
 
 [ARTÍCULOS](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/wiki/ART%C3%8DCULOS)
 
@@ -14,3 +14,5 @@ INDICE
 [DIAPOSITIVA 14: Estado del SIDA](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/wiki/DIAPOSITIVA-14:-ESTADO-DEL-SIDA)
 
 [DIAPOSITIVA 15: Tratamientos](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/wiki/DIAPOSITIVA-15:-TRATAMIENTOS)
+
+[PÓSTER SOBRE VIH Y CANCER](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/wiki/P%C3%93STER)
