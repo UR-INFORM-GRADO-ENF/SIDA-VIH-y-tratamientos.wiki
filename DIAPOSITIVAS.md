@@ -1,1 +1,0 @@
-DIAPOSITIVA 1: ![https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/blob/master/Diapositiva%201.jpg](Origen del SIDA)
