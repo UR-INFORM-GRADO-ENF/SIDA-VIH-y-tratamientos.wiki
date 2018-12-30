@@ -1,4 +1,4 @@
-## **ARTICULO 1** Cáncer en pacientes viviendo con VIH/sida
+### ## **ARTICULO 1** Cáncer en pacientes viviendo con VIH/sida
 
 **RESUMEN:** Introducción: Las personas con infección por el VIH tienen un riesgo mayor de padecer ciertos tipos de cáncer que las personas del mismo grupo de edad que no tienen dicha infección. Tres de estos cánceres son: el sarcoma de Kaposi, el linfoma Hodgkin y el cáncer de cérvix. Objetivo: Profundizar los aspectos esenciales de los cánceres más frecuentes en pacientes viviendo con VIH/sida.  Métodos: Revisión bibliográfica sobre los tipos de cáncer en pacientes seropositivos. Para ello se consultaron varios sitios web certificados, revistas electrónicas y libros, haciendo uso de buscadores. Los resultados se presentaron mediante programas de paquete Office 2007 tales como Microsoft Word.  Conclusiones: Es importante conocer los tipos de cáncer más frecuentes en pacientes viviendo con VIH/sida. Se profundizó en los cánceres más frecuentes tales como el sarcoma de Kaposi, linfomas de Hodgkin, el cáncer de cérvix entre otros.
 
