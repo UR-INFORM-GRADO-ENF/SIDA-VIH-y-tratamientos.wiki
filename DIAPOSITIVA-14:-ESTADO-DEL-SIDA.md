@@ -1,7 +1,6 @@
 ![ESTADO DEL SIDA](https://github.com/UR-INFORM-GRADO-ENF/SIDA-VIH-y-tratamientos/blob/master/Diapositiva%204.jpg)
 
 **DESCRIPCIÓN:**
-# ESTADO DEL SIDA
 ## El sida a nivel mundial está distribuido de la siguiente manera:
 
 ***
